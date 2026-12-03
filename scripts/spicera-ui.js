@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const els=document.querySelectorAll(".spicera-reveal,.reveal");const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("is-visible")}),{threshold:.12});els.forEach(e=>io.observe(e));});

@@ -1,0 +1,24 @@
+/* Spicera visual and responsive refinement */
+.sp-zoff-header{background:transparent!important;border:0!important;backdrop-filter:none!important}
+.sp-zoff-nav{background:rgba(255,255,255,.12)!important;backdrop-filter:blur(16px) saturate(145%)!important;-webkit-backdrop-filter:blur(16px) saturate(145%)!important;border-bottom:1px solid rgba(255,255,255,.28)!important;box-shadow:0 8px 30px rgba(25,18,10,.045)!important}
+.sp-zoff-links a,.sp-zoff-links button{ text-shadow:0 1px 10px rgba(255,255,255,.22)}
+.sp-zoff-drop{background:rgba(255,252,246,.97)!important;backdrop-filter:blur(14px)}
+.sp-zoff-mobile{background:rgba(255,252,246,.98)!important;backdrop-filter:blur(18px)}
+/* Product catalogue: three clear cards per desktop row */
+.spicera-page .product-grid,.sp-page-unique .product-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px!important;align-items:stretch}
+.spicera-page .product-card{max-width:none!important;width:100%!important;display:flex!important;flex-direction:column!important}
+.spicera-page .product-card .product-photo{height:230px!important}
+.spicera-page .product-card .product-details{flex:1}
+.spicera-page .product-card .add-button,.spicera-page .product-card .buy-now{min-height:42px!important;font-size:12px!important}
+.spicera-page .product-card .add-button{margin-top:auto!important}
+/* Product detail purchase controls */
+.spicera-product-copy .spicera-btn:not([disabled]),.spicera-product-copy button:not([disabled]){min-height:46px;border-radius:12px;padding:0 24px;font-weight:800;transition:transform .2s,box-shadow .2s}
+.spicera-product-copy .spicera-btn:hover,.spicera-product-copy button:not([disabled]):hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(0,0,0,.13)}
+/* Consistent motion */
+.spicera-page section,.sp-page-unique>section,.spx-final-unique,.sp-cta-section{animation:spSectionIn .7s cubic-bezier(.2,.7,.2,1) both}
+.product-card,.sp-photo-grid article,.spx-final-card,.flavour-card{transition:transform .28s ease,box-shadow .28s ease}
+.product-card:hover,.sp-photo-grid article:hover,.spx-final-card:hover,.flavour-card:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(30,20,10,.13)}
+@keyframes spSectionIn{from{opacity:.0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.spicera-page .product-grid,.sp-page-unique .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}.spicera-page .product-card .product-photo{height:180px!important}.sp-zoff-nav{background:rgba(255,255,255,.28)!important}.sp-zoff-mobile{top:96px}}
+@media(max-width:520px){.spicera-page .product-grid,.sp-page-unique .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.spicera-page .product-card{padding:6px!important}.spicera-page .product-card .product-photo{height:145px!important}.spicera-page .product-card .add-button,.spicera-page .product-card .buy-now{font-size:10px!important;min-height:36px!important}.spicera-page .product-card>h3,.spicera-page .product-card>h3 a{font-size:11px!important}.sp-zoff-mobile{top:96px;max-height:calc(100dvh - 96px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
