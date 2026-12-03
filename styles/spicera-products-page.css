@@ -1,0 +1,49 @@
+/* Spicera premium product collection */
+.spicera-products-page{background:#0d0d0c;color:#f8f1df;padding:54px 0 76px}
+.spicera-products-page>.container{max-width:1320px}
+.spicera-products-page .spicera-eyebrow{color:#d6a83f;letter-spacing:.22em;font-weight:800;font-size:12px}
+.spicera-products-page h1{color:#f4d27c;font-family:Georgia,serif;font-size:clamp(32px,4vw,52px);line-height:1.08;margin:12px 0}
+.spicera-products-page .lead{color:#d4c9b1;max-width:760px;line-height:1.75}
+.spicera-products-page .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.spicera-products-page .product-card{position:relative;overflow:hidden;background:linear-gradient(160deg,#1c1c1a,#10100f 72%);border:1px solid rgba(214,168,63,.42);border-radius:18px;padding:14px;color:#f8f1df;box-shadow:0 12px 34px rgba(0,0,0,.3);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.spicera-products-page .product-card:hover{transform:translateY(-6px);border-color:#e5bd5e;box-shadow:0 18px 40px rgba(0,0,0,.48),0 0 0 1px rgba(214,168,63,.12)}
+.spicera-products-page .product-photo{display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:260px;border-radius:12px;background:radial-gradient(ellipse at 50% 48%,#3a2b13 0%,#171614 54%,#10100f 100%);border:1px solid rgba(255,255,255,.06)}
+.spicera-products-page .product-photo img{width:100%;height:260px;object-fit:contain;padding:8px;transition:transform .35s ease;filter:drop-shadow(0 12px 12px rgba(0,0,0,.35))}
+.spicera-products-page .product-card:hover .product-photo img{transform:scale(1.045)}
+.spicera-products-page .product-card h3,.spicera-products-page .product-card h3 a{color:#f6dfaa;font-family:Georgia,serif;font-size:17px;line-height:1.4;text-decoration:none}
+.spicera-products-page .product-card .product-size{color:#d4b76e;font-size:13px}
+.spicera-products-page .product-card .product-details{color:#bdb5a5;font-size:13px;line-height:1.5}
+.spicera-products-page .product-card .product-price{color:#f5d47f;font-weight:800;font-size:18px}
+.spicera-products-page .sp-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.spicera-products-page .sp-card-actions .button,.spicera-products-page .sp-card-actions .buy-now{min-height:42px;border-radius:9px;font-weight:750;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:13px}
+.spicera-products-page .sp-card-actions .button{background:#d5a83d!important;color:#17130a!important;border:1px solid #e7c66f!important}
+.spicera-products-page .sp-card-actions .buy-now{background:transparent;color:#f1cf78;border:1px solid #b88c2d}
+.spicera-products-page .spicera-inner-hero__bg{object-fit:cover}
+@media(max-width:1000px){.spicera-products-page .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(max-width:700px){.spicera-products-page{padding:36px 0 54px}.spicera-products-page .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.spicera-products-page .product-card{padding:9px;border-radius:13px}.spicera-products-page .product-photo,.spicera-products-page .product-photo img{min-height:185px;height:185px}.spicera-products-page .product-card h3,.spicera-products-page .product-card h3 a{font-size:14px}.spicera-products-page .sp-card-actions{grid-template-columns:1fr}.spicera-products-page .product-card .product-details{font-size:12px}}
+@media(max-width:380px){.spicera-products-page .product-grid{grid-template-columns:1fr}.spicera-products-page .product-photo,.spicera-products-page .product-photo img{height:240px;min-height:240px}}
+
+
+/* Spicera refreshed white product collection */
+.spicera-products-page{background:#fff!important;color:#211b13!important}
+.spicera-products-page>.container{width:min(100% - 48px,1480px)!important;max-width:1480px!important;margin-inline:auto}
+.spicera-products-page .spicera-eyebrow{color:#a87918!important}
+.spicera-products-page h1{color:#17130d!important}
+.spicera-products-page .lead{color:#665f55!important}
+.spicera-products-page .product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;align-items:stretch;width:100%}
+.spicera-products-page .product-card{background:#fff!important;color:#211b13!important;border:1px solid #eadfc9!important;border-radius:18px;padding:16px;box-shadow:0 8px 28px rgba(40,30,10,.09)!important;display:flex;flex-direction:column;min-width:0}
+.spicera-products-page .product-card:hover{border-color:#c99b38!important;box-shadow:0 16px 34px rgba(40,30,10,.14)!important}
+.spicera-products-page .product-photo{background:#fff!important;border:1px solid #f0e8dc!important;min-height:250px}
+.spicera-products-page .product-photo img{height:250px;object-fit:contain;padding:12px;filter:none!important}
+.spicera-products-page .product-card h3,.spicera-products-page .product-card h3 a{color:#211b13!important}
+.spicera-products-page .product-card .product-size{color:#766b5b!important}
+.spicera-products-page .product-card .product-details{color:#6d665c!important}
+.spicera-products-page .product-card .product-price{color:#946b16!important;margin-top:auto}
+.spicera-products-page .sp-card-actions{margin-top:14px}
+.spicera-products-page .sp-card-actions .buy-now{color:#78530d!important;border-color:#c99b38!important}
+.spicera-products-page .spicera-inner-hero__text{color:#211b13}
+.spicera-products-page .spicera-inner-hero__text h1{color:#fff!important}
+.spicera-products-page .spicera-inner-hero__text p{color:#fff!important}
+@media(min-width:1200px){.spicera-products-page .product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}
+@media(max-width:1000px){.spicera-products-page .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.spicera-products-page>.container{width:calc(100% - 28px)!important}.spicera-products-page .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.spicera-products-page .product-photo,.spicera-products-page .product-photo img{height:180px;min-height:180px}}
